@@ -1,0 +1,207 @@
+/* =========================
+   Reset
+========================= */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* =========================
+   Body
+========================= */
+body {
+  font-family: 'Roboto', sans-serif;
+  text-align: center;
+  background: url('img/hex.webp') no-repeat center center fixed;
+  background-size: cover;
+  color: #fff;
+  padding: 30px;
+  line-height: 1.6;
+}
+
+/* =========================
+   Navigation Bar
+========================= */
+.navbar {
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  padding: 10px 30px;
+  margin-bottom: 30px;
+  border-radius: 10px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Logo */
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.navbar-logo i {
+  color: #ffffff; /* white icon */
+}
+
+/* Navigation Links */
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.navbar ul li a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.navbar ul li a:hover {
+  color: #7fdcff; /* light blue hover */
+}
+
+/* =========================
+   Containers
+========================= */
+.container {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 25px;
+  background-color: rgba(0, 0, 0, 0.55);
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.container:hover {
+  transform: translateY(-5px);
+  background-color: rgba(0, 0, 0, 0.65);
+}
+
+/* =========================
+   Headings
+========================= */
+h2 {
+  margin-bottom: 15px;
+  font-size: 2rem;
+  color: #ffffff;
+  text-decoration: underline;
+  text-decoration-color: #7fdcff; /* light blue underline */
+}
+
+/* =========================
+   Hero Section
+========================= */
+.hero {
+  padding: 20px 15px;
+}
+
+/* =========================
+   Square Profile Carousel
+========================= */
+.carousel {
+  position: relative;
+  width: 200px;
+  height: 200px;
+  margin: 20px auto;
+  overflow: hidden;
+  border-radius: 50%; /* profile-picture circle */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+
+.carousel img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  transition: opacity 1s ease;
+}
+
+.carousel img.active {
+  opacity: 1;
+  position: relative;
+}
+
+/* Carousel Arrows */
+.carousel .prev,
+.carousel .next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(127, 220, 255, 0.25);
+  color: #ffffff;
+  border: none;
+  padding: 10px 14px;
+  cursor: pointer;
+  border-radius: 50%;
+  font-size: 1.2rem;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.carousel .prev:hover,
+.carousel .next:hover {
+  background-color: rgba(127, 220, 255, 0.5);
+  transform: translateY(-50%) scale(1.1);
+}
+
+/* =========================
+   Projects Section
+========================= */
+.projects p {
+  text-align: left;
+  margin-left: 20px;
+}
+
+/* =========================
+   Links
+========================= */
+a {
+  color: #ffffff;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #7fdcff;
+  text-decoration: underline;
+}
+
+/* =========================
+   Skills Section
+========================= */
+.skills-section .skills-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.skills-container .skill {
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  border-radius: 15px;
+  width: 120px;
+  text-align: center;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.skills-container .skill:hover {
+  transform: translateY(-5px);
+  background-color: rgba(127, 220, 255, 0.2);
+}
+
+.skills-container i {
+  margin-bottom: 10px;
+  color: #ffffff;
+}

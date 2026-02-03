@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navigation Bar -->
+<nav class="navbar">
+  <div class="navbar-logo">
+    <i class="fas fa-laptop-code"></i> <!-- example icon, can replace -->
+    <span>Tina Ly</span>
+  </div>
+  <ul>
+    <li><a href="#hero">Home</a></li>
+    <li><a href="#about">About Me</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+
+  <!-- Hero Section -->
+  <div id="hero" class="container hero">
+    <div class="carousel">
+      <img src="img/profilepic.jpg" class="active" alt="Slide 1">
+      <img src="img/casper.jpg" alt="Slide 2">
+      <img src="img/plane.jpg" alt="Slide 3">
+
+      <!-- Carousel Arrows -->
+      <button class="prev">&#10094;</button>
+      <button class="next">&#10095;</button>
+    </div>
+    <div class="hero-name">Tina Ly</div>
+  </div>
+
+  <!-- About Me Section -->
+  <div id="about" class="container about-me">
+    <h2>About Me</h2>
+    <p><strong>Major:</strong> Computer Engineering Technology</p>
+    <br>
+    <p>I am a fast learner who is adaptable and passionate about working with technology, with a strong 
+        interest in creating practical solutions and continuously developing new skills. Outside of my 
+        technical pursuits, I enjoy spending time with my dog and exploring new places through travel, as these 
+        experiences help me recharge, broaden my perspective, and stay curious both personally and professionally.
+    </p>
+  </div>
+
+  <!-- Projects Section -->
+  <div id="projects" class="container projects">
+    <h2>Projects</h2>
+    <p><strong>Project 1:</strong> Portfolio Website</p>
+ <!--  *save for future alterations*
+    <p>Project 2: </p>
+    <p>Project 3: </p>
+ -->    
+  </div>
+
+  <!-- Skills Section -->
+  <div id="skills" class="container skills-section">
+    <h2>Skills</h2>
+    <div class="skills-container">
+      <div class="skill">
+        <i class="fab fa-html5 fa-3x"></i>
+        <p>HTML</p>
+      </div>
+      <div class="skill">
+        <i class="fab fa-css3-alt fa-3x"></i>
+        <p>CSS</p>
+      </div>
+      <div class="skill">
+        <i class="fab fa-js fa-3x"></i>
+        <p>JavaScript</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Contact Section -->
+  <div id="contact" class="container contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:tly1@kent.edu">tly1@kent.edu</a></p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/yourprofile" target="_blank">https://www.linkedin.com/in/tina-tly/</a></p>
+  </div>
+
+  <!-- Carousel JS -->
+  <script src="script.js"></script>
+
+</body>
+</html>
